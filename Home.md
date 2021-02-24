@@ -14,7 +14,7 @@
 
 ## Would this idea for a game be worth pursuing? 
 
-#Design question: 
-#Does playing as a monster-like character make seem for players that the main character is a bad guy or not? 
+# Design question: 
+# Does playing as a monster-like character make seem for players that the main character is a bad guy or not? 
 
-##Design Journal
+## Design Journal
