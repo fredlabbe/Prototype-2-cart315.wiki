@@ -39,3 +39,8 @@ Day 8 (submission and class day): Made the character not go through with Joachim
 
 ## Design Question Response after playtest 
 
+First, I realized that there was in fact an issue with the camera that was going wild on other computers but not mine. I think it is because I deleted some files that were named too big when pushing my Prototype on Github, but I am not sure. Joachim thinks that the issue is that my computer is too strong compared to others', so when they open the file, it is too big and their computer can't handle it, but mine can. 
+
+I realized that there is also another issue with the programming. Joachim showed me how to make the character run by alternating between two speeds that are variables at the top of the movement scripts, the speed when not sprinting and sprintSpeed when sprinting. However, when trying to adjust the sprintSpeed byb responding to one of the playtesters' comments that said that the sprintSpeed was too slow, I realized by Debug.Log that the speed that the character is going never changed if I change sprintSpeed at the top. Therefore, if I choose to continue this game for my final project, I should address this issue. 
+
+My Design Question was:  Does playing as a monster-like character make seem for players that the main character is a bad guy or not? I wanted to know if playing as this character I made was going to let the playtesters think that this character is a bad guy or not, because he looks like a monster and monsters are usually bad, right?
